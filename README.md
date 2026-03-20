@@ -1,5 +1,5 @@
-# 🚀 Vibe Coder API
-**Vibe Coder Internship — Week 2**
+
+
 > Theme: Make things actually work under the hood
 
 A production-ready Node.js/Express REST API with JWT authentication, MongoDB, full CRUD for users, unit tests, and error handling middleware.
@@ -138,4 +138,3 @@ The global error handler (`src/middleware/errorHandler.js`) handles:
 
 ---
 
-*Built for Vibe Coder Internship — Week 2*
